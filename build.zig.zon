@@ -1,0 +1,12 @@
+.{
+    .name = .hotload,
+    .fingerprint = 0xd4871d7d38486e67,
+    .version = "1.1.0",
+    .minimum_zig_version = "0.17.1",
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "hotload.zig",
+    },
+}
